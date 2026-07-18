@@ -1,0 +1,122 @@
+[
+  {
+    "document_number": 1,
+    "filename": "01_machine_condition_risk_report.xlsx",
+    "format": "xlsx",
+    "purpose": "Machine technical condition and probability of failure"
+  },
+  {
+    "document_number": 2,
+    "filename": "02_fixed_asset_and_machinery_register.xlsx",
+    "format": "xlsx",
+    "purpose": "Machine accounting, replacement and useful-life data"
+  },
+  {
+    "document_number": 3,
+    "filename": "03_maintenance_history_and_work_orders.csv",
+    "format": "csv",
+    "purpose": "Historical work orders, downtime and maintenance cost"
+  },
+  {
+    "document_number": 4,
+    "filename": "04_production_and_downtime_report.xlsx",
+    "format": "xlsx",
+    "purpose": "Production economics and downtime impact"
+  },
+  {
+    "document_number": 5,
+    "filename": "05_demand_forecast_and_confirmed_orders.xlsx",
+    "format": "xlsx",
+    "purpose": "Demand, confirmed orders and peak-utilization exposure"
+  },
+  {
+    "document_number": 6,
+    "filename": "06_balance_sheet.xlsx",
+    "format": "xlsx",
+    "purpose": "Liquidity, assets, debt and equity position"
+  },
+  {
+    "document_number": 7,
+    "filename": "07_income_statement.xlsx",
+    "format": "xlsx",
+    "purpose": "Profitability, maintenance, insurance and interest burden"
+  },
+  {
+    "document_number": 8,
+    "filename": "08_cash_flow_statement.xlsx",
+    "format": "xlsx",
+    "purpose": "Actual cash generation, capex and debt cash flows"
+  },
+  {
+    "document_number": 9,
+    "filename": "09_cash_budget_and_treasury_forecast.xlsx",
+    "format": "xlsx",
+    "purpose": "Forward-looking cash affordability"
+  },
+  {
+    "document_number": 10,
+    "filename": "10_debt_and_credit_line_schedule.xlsx",
+    "format": "xlsx",
+    "purpose": "Existing credit availability and covenants"
+  },
+  {
+    "document_number": 11,
+    "filename": "11_insurance_policies_and_coverage_schedule.xlsx",
+    "format": "xlsx",
+    "purpose": "Existing insurance coverage and exclusions"
+  },
+  {
+    "document_number": 12,
+    "filename": "12_repair_and_preventive_maintenance_quotation.pdf",
+    "format": "pdf",
+    "purpose": "Preventive-maintenance and repair commercial offers"
+  },
+  {
+    "document_number": 13,
+    "filename": "13_replacement_equipment_quotation.pdf",
+    "format": "pdf",
+    "purpose": "Replacement-equipment commercial offers"
+  },
+  {
+    "document_number": 14,
+    "filename": "14_lease_loan_and_refinancing_offers.xlsx",
+    "format": "xlsx",
+    "purpose": "Loan and lease funding offers"
+  },
+  {
+    "document_number": 15,
+    "filename": "15_customer_contracts_and_penalty_clauses.docx",
+    "format": "docx",
+    "purpose": "Customer delivery penalties and contract exposure"
+  },
+  {
+    "document_number": 16,
+    "filename": "16_spare_parts_inventory_report.xlsx",
+    "format": "xlsx",
+    "purpose": "Spare-part availability and stockout risk"
+  },
+  {
+    "document_number": 17,
+    "filename": "17_supplier_lead_time_and_service_agreements.docx",
+    "format": "docx",
+    "purpose": "Supplier response and delivery commitments"
+  },
+  {
+    "document_number": 18,
+    "filename": "18_business_continuity_and_machine_criticality_matrix.xlsx",
+    "format": "xlsx",
+    "purpose": "Machine bottleneck, safety and continuity criticality"
+  },
+  {
+    "document_number": 19,
+    "filename": "19_statement_of_changes_in_equity.xlsx",
+    "format": "xlsx",
+    "purpose": "Equity movements and owner financial cushion"
+  },
+  {
+    "document_number": 20,
+    "filename": "20_tax_and_depreciation_summary.xlsx",
+    "format": "xlsx",
+    "purpose": "Tax depreciation and estimated tax shields"
+  }
+]

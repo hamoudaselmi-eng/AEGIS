@@ -1,0 +1,48 @@
+machine_id,date,type,description,cost_usd,duration_hours,technician
+M001,2022-04-14,preventive,Turret indexing calibration,2237.18,3.1,J. Okafor
+M001,2024-01-10,preventive,Turret indexing calibration,2545.21,3.8,R. Kowalski
+M001,2024-04-02,preventive,Spindle alignment check and way lubrication,1387.25,6.8,J. Okafor
+M001,2024-05-02,preventive,Spindle alignment check and way lubrication,2359.53,4.8,R. Kowalski
+M001,2024-08-09,corrective,Repaired chuck actuator leak,13517.06,8.5,D. Fontaine
+M001,2025-09-23,preventive,Spindle alignment check and way lubrication,672.13,5.2,J. Okafor
+M002,2015-09-01,preventive,Hydraulic fluid and filter change,1533.03,3.3,R. Kowalski
+M002,2016-08-22,preventive,Hydraulic fluid and filter change,1882.59,6.7,D. Fontaine
+M002,2017-07-26,preventive,Ram gib adjustment and slide lube,811.52,6.4,M. Reyes
+M002,2020-10-05,preventive,Ram gib adjustment and slide lube,1969.06,5.5,J. Okafor
+M002,2025-09-23,corrective,Rebuilt main cylinder seals after pressure loss,44601.8,58.3,J. Okafor
+M002,2025-10-25,corrective,Rebuilt main cylinder seals after pressure loss,52899.99,41.5,R. Kowalski
+M003,2022-06-23,preventive,Belt tracking adjustment and roller lube,922.47,6.8,S. Patel
+M003,2025-08-18,preventive,Belt tracking adjustment and roller lube,1343.45,7.5,J. Okafor
+M003,2025-10-22,preventive,Belt tracking adjustment and roller lube,2252.29,5.7,M. Reyes
+M004,2022-04-23,preventive,Barrel/screw inspection and platen lube,1742.9,6.5,M. Reyes
+M004,2022-05-25,preventive,Barrel/screw inspection and platen lube,2257.4,3.7,D. Fontaine
+M004,2024-04-22,preventive,Hydraulic oil analysis and top-up,861.27,3.5,S. Patel
+M004,2025-05-18,corrective,Repaired heater band failure on zone 3,34432.88,74.4,J. Okafor
+M004,2026-03-19,preventive,Hydraulic oil analysis and top-up,1628.34,2.9,M. Reyes
+M004,2026-04-30,preventive,Barrel/screw inspection and platen lube,1912.12,7.9,J. Okafor
+M005,2019-05-11,preventive,Air/oil separator and filter service,1920.08,3.0,T. Nguyen
+M005,2020-01-08,preventive,Air/oil separator and filter service,741.22,4.5,S. Patel
+M005,2020-10-06,preventive,Air/oil separator and filter service,1993.86,3.6,S. Patel
+M005,2020-12-06,preventive,Air/oil separator and filter service,2367.17,6.8,R. Kowalski
+M005,2023-11-20,preventive,Valve plate inspection,805.08,2.1,T. Nguyen
+M005,2025-12-22,corrective,Replaced failing airend bearing (high vibration),10155.4,12.9,T. Nguyen
+M005,2026-02-03,corrective,Repaired unloader valve fault,13665.78,7.2,R. Kowalski
+M006,2022-09-14,preventive,TCP recalibration and cable dress check,1754.21,6.2,T. Nguyen
+M006,2022-12-29,preventive,Wire feeder and liner replacement,1354.07,3.1,J. Okafor
+M006,2023-04-01,preventive,TCP recalibration and cable dress check,2635.71,4.6,R. Kowalski
+M006,2024-05-18,preventive,TCP recalibration and cable dress check,1551.84,4.0,M. Reyes
+M006,2025-09-03,preventive,TCP recalibration and cable dress check,2967.84,5.4,R. Kowalski
+M007,2013-04-08,preventive,Burner tune-up and combustion analysis,2229.03,6.1,D. Fontaine
+M007,2015-10-21,preventive,"Annual inspection: tubes, refractory, safety valves",1253.02,4.6,J. Okafor
+M007,2025-06-22,preventive,Burner tune-up and combustion analysis,2139.99,4.2,S. Patel
+M007,2025-08-01,preventive,Burner tune-up and combustion analysis,1794.59,2.1,M. Reyes
+M007,2025-08-04,corrective,Plugged leaking fire tube,65268.53,73.5,R. Kowalski
+M007,2025-12-11,corrective,Replaced feedwater regulator after low-water trips,45830.83,48.2,S. Patel
+M007,2026-04-30,preventive,"Annual inspection: tubes, refractory, safety valves",2287.33,8.0,T. Nguyen
+M007,2026-05-11,corrective,Replaced feedwater regulator after low-water trips,59449.93,73.9,J. Okafor
+M008,2019-05-27,preventive,Mechanical seal inspection and coupling alignment,2471.24,7.8,S. Patel
+M008,2026-01-30,preventive,Mechanical seal inspection and coupling alignment,1871.55,3.9,T. Nguyen
+M008,2026-03-03,corrective,Replaced degraded bearing and mechanical seal (high vibration),3776.55,39.1,J. Okafor
+M008,2026-04-13,corrective,Corrected shaft misalignment after coupling wear,5822.1,33.6,R. Kowalski
+M008,2026-06-07,preventive,Mechanical seal inspection and coupling alignment,1986.75,7.4,S. Patel
+M008,2026-06-09,preventive,Mechanical seal inspection and coupling alignment,793.81,3.3,T. Nguyen

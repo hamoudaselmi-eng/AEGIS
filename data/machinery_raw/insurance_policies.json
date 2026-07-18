@@ -1,0 +1,21 @@
+{
+  "policies": [
+    {
+      "policy_id": "EB-2025-4417",
+      "insurer": "Granite State Mutual",
+      "policy_type": "equipment_breakdown",
+      "coverage_basis": "blanket",
+      "annual_premium_usd": 78000,
+      "deductible_usd": 50000,
+      "coverage_limit_usd": 1000000,
+      "per_occurrence": true,
+      "expiration_date": "2026-11-30",
+      "named_exclusions": [
+        "wear and tear",
+        "gradual deterioration",
+        "corrosion, erosion and boiler scale buildup"
+      ],
+      "notes": "Blanket limit shared across all scheduled equipment; no per-machine sublimits. Exclusions mean slow degradation failures (exactly what the sensors detect) are NOT covered."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "company_name": "Carthage Components Industries S.A.",
+    "calculation_date": "2026-07-18T12:30:08",
+    "currency": "TND",
+    "source": "Eight generated MVP files",
+    "human_review_required": true
+  },
+  "liquidity_kpis": {
+    "working_capital_tnd": 3700000.0,
+    "current_ratio": 1.860465,
+    "quick_ratio": 0.988372,
+    "cash_ratio": 0.430233,
+    "inventory_to_current_assets_ratio": 0.3875,
+    "cash_runway_months": 0.474359,
+    "minimum_forecast_cash_tnd": 1804000.0,
+    "average_forecast_cash_tnd": 2033833.33,
+    "minimum_forecast_cash_runway_months": 0.462564
+  },
+  "profitability_and_cost_kpis": {
+    "gross_margin": 0.364583,
+    "ebitda_margin": 0.152083,
+    "operating_margin": 0.114583,
+    "net_profit_margin": 0.066458,
+    "maintenance_cost_ratio": 0.047917,
+    "insurance_cost_ratio": 0.014583
+  },
+  "cash_flow_and_debt_kpis": {
+    "free_cash_flow_tnd": 2200000.0,
+    "operating_cash_flow_margin": 0.088542,
+    "capex_coverage_ratio": 1.758621,
+    "interest_coverage_ratio": 4.4,
+    "simplified_dscr_principal_only": 3.642857,
+    "simplified_dscr_including_interest": 1.758621,
+    "debt_to_assets_ratio": 0.302326,
+    "debt_to_equity_ratio": 0.590909
+  },
+  "credit_portfolio_kpis": {
+    "total_credit_limit_tnd": 8250000.0,
+    "total_credit_used_tnd": 2700000.0,
+    "total_credit_headroom_tnd": 5550000.0,
+    "portfolio_credit_utilization_ratio": 0.327273,
+    "weighted_average_borrowing_rate": 0.084667,
+    "minimum_dscr_covenant_headroom": 0.71
+  },
+  "insurance_portfolio_kpis": {
+    "total_annual_premium_tnd": 365400.0,
+    "total_coverage_limit_tnd": 10170000.0,
+    "total_uninsured_replacement_exposure_tnd": 7117795.0,
+    "premium_to_coverage_ratio": 0.035929
+  }
+}

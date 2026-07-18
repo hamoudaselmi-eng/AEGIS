@@ -1,0 +1,23 @@
+Extraction and Validation Report
+==================================
+Run date: 2026-07-18T12:30:05
+
+PASS - 10 unique machines extracted from the condition report.
+PASS - Machine IDs are consistent in asset_register.
+PASS - Machine IDs are consistent in production_impact.
+PASS - Machine IDs are consistent in insurance_policies.
+PASS - 30 maintenance records validated.
+PASS - All failure probabilities and confidence values are within [0, 1].
+PASS - Balance sheet balances.
+PASS - Credit headroom is non-negative.
+PASS - 59 strategy, insurance and funding records extracted.
+
+Generated eight MVP files:
+- machine_risk.csv
+- asset_register.csv
+- maintenance_history.csv
+- production_impact.csv
+- financial_summary.json
+- credit_lines.csv
+- insurance_policies.csv
+- strategy_quotes.csv

@@ -1,0 +1,16 @@
+{
+  "current_cash_usd": 2000000.0,
+  "avg_monthly_opex_usd": 820359.67,
+  "credit_limit_usd": 5000000.0,
+  "credit_drawn_usd": 3400000.0,
+  "credit_interest_rate_pct": 7.15,
+  "coverage_limit_usd": 1000000.0,
+  "deductible_usd": 50000.0,
+  "annual_premium_usd": 78000.0,
+  "policy_exclusions": [
+    "wear and tear",
+    "gradual deterioration",
+    "corrosion, erosion and boiler scale buildup"
+  ],
+  "as_of_month": "2026-06"
+}

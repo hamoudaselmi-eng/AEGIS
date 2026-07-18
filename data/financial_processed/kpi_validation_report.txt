@@ -1,0 +1,16 @@
+KPI Calculation Validation Report
+=================================
+Run date: 2026-07-18T12:30:08
+
+PASS - 10 machine KPI rows generated.
+PASS - Failure probabilities remain within [0, 1].
+PASS - All calculated failure losses are non-negative.
+PASS - 50 strategy evaluations generated.
+PASS - Portfolio ranking is sequential and complete.
+PASS - Financial KPI groups calculated successfully.
+
+Generated KPI files:
+- financial_kpis.json
+- machine_kpis.csv
+- strategy_evaluation.csv
+- portfolio_ranking.csv

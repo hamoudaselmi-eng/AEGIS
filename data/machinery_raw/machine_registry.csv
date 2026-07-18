@@ -1,0 +1,9 @@
+machine_id,machine_type,manufacturer,model,install_date,expected_lifespan_years,last_major_maintenance_date,is_bottleneck,replacement_cost_usd,typical_repair_cost_usd,rated_downtime_cost_per_hour_usd,typical_failure_downtime_hours,failure_threshold_deviation,primary_sensor
+M001,cnc_lathe,Haasner Machine Tools,TL-450,2019-03-12,15,2025-11-04,False,320000,18000,900,24,0.45,vibration_rms_mm_s
+M002,hydraulic_stamping_press,Schultz Pressen,HSP-800,2012-06-20,20,2025-02-17,True,1250000,45000,3200,72,0.4,acoustic_emission_db
+M003,conveyor_system,Dornbach Fördertechnik,CX-1200,2016-09-05,25,2026-01-22,False,180000,6000,1500,8,0.55,motor_current_draw_amps
+M004,injection_molder,Arburgo Kunststofftechnik,IM-3500,2014-04-30,18,2025-08-11,True,2100000,60000,2600,96,0.42,motor_current_draw_amps
+M005,industrial_air_compressor,Ingersen Air Systems,RSX-75,2018-01-16,12,2025-05-29,False,145000,12000,700,16,0.5,vibration_rms_mm_s
+M006,robotic_welding_cell,Kukova Robotics,RW-620,2021-05-03,12,2026-03-09,False,480000,22000,1800,36,0.48,motor_current_draw_amps
+M007,boiler,Clevemont Thermal,FT-900,2011-10-12,30,2025-09-30,False,850000,55000,2100,120,0.35,acoustic_emission_db
+M008,centrifugal_pump,Fluxor Pump Co.,CPX-300,2015-07-21,15,2024-12-02,True,95000,9000,4000,60,0.5,vibration_rms_mm_s

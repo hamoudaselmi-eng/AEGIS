@@ -1,0 +1,151 @@
+{
+  "metadata": {
+    "company_name": "Carthage Components Industries S.A.",
+    "location": "Sfax, Tunisia",
+    "case_type": "Realistic fictional industrial case",
+    "currency": "TND",
+    "balance_sheet_date": "2026-06-30",
+    "decision_date": "2026-07-15"
+  },
+  "balance_sheet": {
+    "cash_and_cash_equivalents": 1850000.0,
+    "accounts_receivable": 2400000.0,
+    "inventory": 3100000.0,
+    "other_current_assets": 650000.0,
+    "total_current_assets": 8000000.0,
+    "property_plant_and_equipment_net": 12500000.0,
+    "other_non_current_assets": 1000000.0,
+    "total_assets": 21500000.0,
+    "accounts_payable": 2100000.0,
+    "short_term_debt": 1300000.0,
+    "accrued_expenses_and_other_current_liabilities": 900000.0,
+    "total_current_liabilities": 4300000.0,
+    "long_term_debt": 5200000.0,
+    "other_non_current_liabilities": 1000000.0,
+    "total_liabilities": 10500000.0,
+    "share_capital": 6500000.0,
+    "retained_earnings_and_reserves": 4500000.0,
+    "total_equity": 11000000.0,
+    "total_liabilities_and_equity": 21500000.0
+  },
+  "income_statement_monthly_average": {
+    "revenue": 4800000.0,
+    "cost_of_goods_sold": -3050000.0,
+    "gross_profit": 1750000.0,
+    "selling_and_administrative_expenses": -720000.0,
+    "maintenance_expense": -230000.0,
+    "insurance_expense": -70000.0,
+    "ebitda": 730000.0,
+    "depreciation_expense": -180000.0,
+    "operating_profit_ebit": 550000.0,
+    "interest_expense": -125000.0,
+    "profit_before_tax": 425000.0,
+    "income_tax_expense": -106000.0,
+    "net_profit": 319000.0,
+    "average_monthly_operating_cash_outflow": 3900000.0
+  },
+  "cash_flow_trailing_12_months": {
+    "net_cash_from_operating_activities": 5100000.0,
+    "insurance_recoveries_received": 180000.0,
+    "capital_expenditures": -2900000.0,
+    "new_borrowing": 1200000.0,
+    "debt_principal_repayments": -1400000.0,
+    "dividends_paid": -1920000.0,
+    "foreign_exchange_and_other_movements": -30000.0,
+    "beginning_cash_balance": 1620000.0,
+    "ending_cash_balance": 1850000.0
+  },
+  "treasury_forecast_6_months": [
+    {
+      "month": "2026-07",
+      "opening_cash_tnd": 1850000.0,
+      "cash_receipts_tnd": 5050000.0,
+      "cash_payments_tnd": 4770000.0,
+      "debt_service_tnd": 162000.0,
+      "planned_capex_tnd": 0.0,
+      "closing_cash_tnd": 1968000.0
+    },
+    {
+      "month": "2026-08",
+      "opening_cash_tnd": 1968000.0,
+      "cash_receipts_tnd": 5280000.0,
+      "cash_payments_tnd": 4870000.0,
+      "debt_service_tnd": 162000.0,
+      "planned_capex_tnd": 75000.0,
+      "closing_cash_tnd": 2141000.0
+    },
+    {
+      "month": "2026-09",
+      "opening_cash_tnd": 2141000.0,
+      "cash_receipts_tnd": 4950000.0,
+      "cash_payments_tnd": 4990000.0,
+      "debt_service_tnd": 162000.0,
+      "planned_capex_tnd": 135000.0,
+      "closing_cash_tnd": 1804000.0
+    },
+    {
+      "month": "2026-10",
+      "opening_cash_tnd": 1804000.0,
+      "cash_receipts_tnd": 5620000.0,
+      "cash_payments_tnd": 5080000.0,
+      "debt_service_tnd": 162000.0,
+      "planned_capex_tnd": 90000.0,
+      "closing_cash_tnd": 2092000.0
+    },
+    {
+      "month": "2026-11",
+      "opening_cash_tnd": 2092000.0,
+      "cash_receipts_tnd": 5450000.0,
+      "cash_payments_tnd": 5020000.0,
+      "debt_service_tnd": 162000.0,
+      "planned_capex_tnd": 0.0,
+      "closing_cash_tnd": 2360000.0
+    },
+    {
+      "month": "2026-12",
+      "opening_cash_tnd": 2360000.0,
+      "cash_receipts_tnd": 4980000.0,
+      "cash_payments_tnd": 5160000.0,
+      "debt_service_tnd": 162000.0,
+      "planned_capex_tnd": 180000.0,
+      "closing_cash_tnd": 1838000.0
+    }
+  ],
+  "equity_and_tax_context": {
+    "closing_total_equity_tnd": 11000000.0,
+    "estimated_annual_depreciation_tax_shield_tnd": 206510.42,
+    "standard_vat_rate": 0.19,
+    "corporate_tax_rate_used": 0.25
+  },
+  "calculated_kpis": {
+    "working_capital_tnd": 3700000.0,
+    "current_ratio": 1.8605,
+    "quick_ratio": 0.9884,
+    "cash_ratio": 0.4302,
+    "debt_to_assets_ratio": 0.3023,
+    "debt_to_equity_ratio": 0.5909,
+    "cash_runway_months": 0.4744,
+    "free_cash_flow_tnd": 2200000.0,
+    "interest_coverage_ratio": 4.4,
+    "simplified_debt_service_coverage_ratio": 3.6429,
+    "minimum_forecast_cash_tnd": 1804000.0
+  },
+  "risk_financing_policy_assumptions": {
+    "minimum_cash_reserve_months": 0.35,
+    "preferred_cash_reserve_months": 0.5,
+    "maximum_single_machine_cash_commitment_pct_of_cash": 0.35,
+    "minimum_simplified_debt_service_coverage_ratio": 1.35,
+    "maximum_credit_utilization_ratio": 0.8,
+    "minimum_recommendation_savings_pct": 0.08,
+    "decision_horizon_days": 90,
+    "human_approval_required": true
+  },
+  "source_documents": [
+    "06_balance_sheet.xlsx",
+    "07_income_statement.xlsx",
+    "08_cash_flow_statement.xlsx",
+    "09_cash_budget_and_treasury_forecast.xlsx",
+    "19_statement_of_changes_in_equity.xlsx",
+    "20_tax_and_depreciation_summary.xlsx"
+  ]
+}

@@ -1,0 +1,60 @@
+﻿quote_id,machine_id,strategy_type,provider,upfront_cost_tnd,financed_amount_tnd,annual_premium_tnd,deductible_tnd,coverage_limit_tnd,annual_interest_rate,term_months,estimated_monthly_payment_tnd,implementation_lead_time_days,planned_downtime_hours,expected_post_action_failure_probability_90d,warranty_months,valid_until,decision_layer,source_document
+RQ-2026-001,M-001,Major repair,Tunisia Industrial Maintenance Services,188139.0,0.0,0.0,0.0,0.0,0.0,0,0.0,12,36.0,0.032,12,2026-08-31,Risk treatment,12_repair_and_preventive_maintenance_quotation.pdf
+PM-2026-001,M-001,Preventive maintenance,Tunisia Industrial Maintenance Services,59500.0,0.0,0.0,0.0,0.0,0.0,0,0.0,7,8.0,0.076,6,2026-08-31,Risk treatment,12_repair_and_preventive_maintenance_quotation.pdf
+RQ-2026-002,M-002,Major repair,Tunisia Industrial Maintenance Services,236572.0,0.0,0.0,0.0,0.0,0.0,0,0.0,12,36.0,0.016,12,2026-08-31,Risk treatment,12_repair_and_preventive_maintenance_quotation.pdf
+PM-2026-002,M-002,Preventive maintenance,Tunisia Industrial Maintenance Services,75922.0,0.0,0.0,0.0,0.0,0.0,0,0.0,7,8.0,0.038,6,2026-08-31,Risk treatment,12_repair_and_preventive_maintenance_quotation.pdf
+RQ-2026-003,M-003,Major repair,Tunisia Industrial Maintenance Services,74494.0,0.0,0.0,0.0,0.0,0.0,0,0.0,12,36.0,0.05,12,2026-08-31,Risk treatment,12_repair_and_preventive_maintenance_quotation.pdf
+PM-2026-003,M-003,Preventive maintenance,Tunisia Industrial Maintenance Services,23205.0,0.0,0.0,0.0,0.0,0.0,0,0.0,7,8.0,0.118,6,2026-08-31,Risk treatment,12_repair_and_preventive_maintenance_quotation.pdf
+RQ-2026-004,M-004,Major repair,Tunisia Industrial Maintenance Services,54978.0,0.0,0.0,0.0,0.0,0.0,0,0.0,12,36.0,0.061,12,2026-08-31,Risk treatment,12_repair_and_preventive_maintenance_quotation.pdf
+PM-2026-004,M-004,Preventive maintenance,Tunisia Industrial Maintenance Services,17017.0,0.0,0.0,0.0,0.0,0.0,0,0.0,7,8.0,0.143,6,2026-08-31,Risk treatment,12_repair_and_preventive_maintenance_quotation.pdf
+RQ-2026-005,M-005,Major repair,Tunisia Industrial Maintenance Services,205632.0,0.0,0.0,0.0,0.0,0.0,0,0.0,12,36.0,0.029,12,2026-08-31,Risk treatment,12_repair_and_preventive_maintenance_quotation.pdf
+PM-2026-005,M-005,Preventive maintenance,Tunisia Industrial Maintenance Services,65212.0,0.0,0.0,0.0,0.0,0.0,0,0.0,7,8.0,0.067,6,2026-08-31,Risk treatment,12_repair_and_preventive_maintenance_quotation.pdf
+RQ-2026-006,M-006,Major repair,Tunisia Industrial Maintenance Services,91630.0,0.0,0.0,0.0,0.0,0.0,0,0.0,12,36.0,0.022,12,2026-08-31,Risk treatment,12_repair_and_preventive_maintenance_quotation.pdf
+PM-2026-006,M-006,Preventive maintenance,Tunisia Industrial Maintenance Services,29274.0,0.0,0.0,0.0,0.0,0.0,0,0.0,7,8.0,0.05,6,2026-08-31,Risk treatment,12_repair_and_preventive_maintenance_quotation.pdf
+RQ-2026-007,M-007,Major repair,Tunisia Industrial Maintenance Services,90797.0,0.0,0.0,0.0,0.0,0.0,0,0.0,12,36.0,0.04,12,2026-08-31,Risk treatment,12_repair_and_preventive_maintenance_quotation.pdf
+PM-2026-007,M-007,Preventive maintenance,Tunisia Industrial Maintenance Services,28560.0,0.0,0.0,0.0,0.0,0.0,0,0.0,7,8.0,0.092,6,2026-08-31,Risk treatment,12_repair_and_preventive_maintenance_quotation.pdf
+RQ-2026-008,M-008,Major repair,Tunisia Industrial Maintenance Services,101745.0,0.0,0.0,0.0,0.0,0.0,0,0.0,12,20.0,0.013,12,2026-08-31,Risk treatment,12_repair_and_preventive_maintenance_quotation.pdf
+PM-2026-008,M-008,Preventive maintenance,Tunisia Industrial Maintenance Services,32844.0,0.0,0.0,0.0,0.0,0.0,0,0.0,7,5.0,0.029,6,2026-08-31,Risk treatment,12_repair_and_preventive_maintenance_quotation.pdf
+RQ-2026-009,M-009,Major repair,Tunisia Industrial Maintenance Services,159817.0,0.0,0.0,0.0,0.0,0.0,0,0.0,12,36.0,0.02,12,2026-08-31,Risk treatment,12_repair_and_preventive_maintenance_quotation.pdf
+PM-2026-009,M-009,Preventive maintenance,Tunisia Industrial Maintenance Services,51170.0,0.0,0.0,0.0,0.0,0.0,0,0.0,7,8.0,0.046,6,2026-08-31,Risk treatment,12_repair_and_preventive_maintenance_quotation.pdf
+RQ-2026-010,M-010,Major repair,Tunisia Industrial Maintenance Services,28560.0,0.0,0.0,0.0,0.0,0.0,0,0.0,12,20.0,0.045,12,2026-08-31,Risk treatment,12_repair_and_preventive_maintenance_quotation.pdf
+PM-2026-010,M-010,Preventive maintenance,Tunisia Industrial Maintenance Services,12495.0,0.0,0.0,0.0,0.0,0.0,0,0.0,7,5.0,0.105,6,2026-08-31,Risk treatment,12_repair_and_preventive_maintenance_quotation.pdf
+EQ-2026-001,M-001,Replacement purchase,Mediterranean Industrial Machinery SARL,2513994.0,0.0,0.0,0.0,0.0,0.0,0,0.0,75,72.0,0.015,24,2026-09-15,Risk treatment,13_replacement_equipment_quotation.pdf
+EQ-2026-002,M-002,Replacement purchase,Mediterranean Industrial Machinery SARL,3619980.0,0.0,0.0,0.0,0.0,0.0,0,0.0,75,72.0,0.015,24,2026-09-15,Risk treatment,13_replacement_equipment_quotation.pdf
+EQ-2026-003,M-003,Replacement purchase,Mediterranean Industrial Machinery SARL,895356.0,0.0,0.0,0.0,0.0,0.0,0,0.0,50,72.0,0.015,24,2026-09-15,Risk treatment,13_replacement_equipment_quotation.pdf
+EQ-2026-004,M-004,Replacement purchase,Mediterranean Industrial Machinery SARL,608328.0,0.0,0.0,0.0,0.0,0.0,0,0.0,50,72.0,0.015,24,2026-09-15,Risk treatment,13_replacement_equipment_quotation.pdf
+EQ-2026-005,M-005,Replacement purchase,Mediterranean Industrial Machinery SARL,2914548.0,0.0,0.0,0.0,0.0,0.0,0,0.0,75,72.0,0.015,24,2026-09-15,Risk treatment,13_replacement_equipment_quotation.pdf
+EQ-2026-006,M-006,Replacement purchase,Mediterranean Industrial Machinery SARL,1093134.0,0.0,0.0,0.0,0.0,0.0,0,0.0,50,72.0,0.015,24,2026-09-15,Risk treatment,13_replacement_equipment_quotation.pdf
+EQ-2026-007,M-007,Replacement purchase,Mediterranean Industrial Machinery SARL,1160964.0,0.0,0.0,0.0,0.0,0.0,0,0.0,50,72.0,0.015,24,2026-09-15,Risk treatment,13_replacement_equipment_quotation.pdf
+EQ-2026-008,M-008,Replacement purchase,Mediterranean Industrial Machinery SARL,1114554.0,0.0,0.0,0.0,0.0,0.0,0,0.0,50,40.0,0.015,24,2026-09-15,Risk treatment,13_replacement_equipment_quotation.pdf
+EQ-2026-009,M-009,Replacement purchase,Mediterranean Industrial Machinery SARL,2464014.0,0.0,0.0,0.0,0.0,0.0,0,0.0,75,72.0,0.015,24,2026-09-15,Risk treatment,13_replacement_equipment_quotation.pdf
+EQ-2026-010,M-010,Replacement purchase,Mediterranean Industrial Machinery SARL,251923.0,0.0,0.0,0.0,0.0,0.0,0,0.0,50,40.0,0.015,24,2026-09-15,Risk treatment,13_replacement_equipment_quotation.pdf
+FIN-LOAN-001,M-001,Equipment term loan,Tunisia Equipment Finance,754198.2,1759795.8,0.0,0.0,0.0,0.081,60,35766.59,15,0.0,,0,2026-08-31,Funding method,14_lease_loan_and_refinancing_offers.xlsx
+FIN-LEASE-001,M-001,Finance lease,Carthage Leasing,251399.4,2262594.6,0.0,0.0,0.0,0.088,60,46748.43,10,0.0,,0,2026-08-31,Funding method,14_lease_loan_and_refinancing_offers.xlsx
+FIN-LOAN-002,M-002,Equipment term loan,Tunisia Equipment Finance,1085994.0,2533986.0,0.0,0.0,0.0,0.081,60,51501.46,15,0.0,,0,2026-08-31,Funding method,14_lease_loan_and_refinancing_offers.xlsx
+FIN-LEASE-002,M-002,Finance lease,Carthage Leasing,361998.0,3257982.0,0.0,0.0,0.0,0.088,60,67314.55,10,0.0,,0,2026-08-31,Funding method,14_lease_loan_and_refinancing_offers.xlsx
+FIN-LOAN-003,M-003,Equipment term loan,Tunisia Equipment Finance,268606.8,626749.2,0.0,0.0,0.0,0.081,60,12738.23,15,0.0,,0,2026-08-31,Funding method,14_lease_loan_and_refinancing_offers.xlsx
+FIN-LEASE-003,M-003,Finance lease,Carthage Leasing,89535.6,805820.4,0.0,0.0,0.0,0.088,60,16649.4,10,0.0,,0,2026-08-31,Funding method,14_lease_loan_and_refinancing_offers.xlsx
+FIN-LOAN-004,M-004,Equipment term loan,Tunisia Equipment Finance,182498.4,425829.6,0.0,0.0,0.0,0.081,60,8654.68,15,0.0,,0,2026-08-31,Funding method,14_lease_loan_and_refinancing_offers.xlsx
+FIN-LEASE-004,M-004,Finance lease,Carthage Leasing,60832.8,547495.2,0.0,0.0,0.0,0.088,60,11312.03,10,0.0,,0,2026-08-31,Funding method,14_lease_loan_and_refinancing_offers.xlsx
+FIN-LOAN-005,M-005,Equipment term loan,Tunisia Equipment Finance,874364.4,2040183.6,0.0,0.0,0.0,0.081,60,41465.28,15,0.0,,0,2026-08-31,Funding method,14_lease_loan_and_refinancing_offers.xlsx
+FIN-LEASE-005,M-005,Finance lease,Carthage Leasing,291454.8,2623093.2,0.0,0.0,0.0,0.088,60,54196.84,10,0.0,,0,2026-08-31,Funding method,14_lease_loan_and_refinancing_offers.xlsx
+FIN-LOAN-006,M-006,Equipment term loan,Tunisia Equipment Finance,327940.2,765193.8,0.0,0.0,0.0,0.081,60,15552.02,15,0.0,,0,2026-08-31,Funding method,14_lease_loan_and_refinancing_offers.xlsx
+FIN-LEASE-006,M-006,Finance lease,Carthage Leasing,109313.4,983820.6,0.0,0.0,0.0,0.088,60,20327.13,10,0.0,,0,2026-08-31,Funding method,14_lease_loan_and_refinancing_offers.xlsx
+FIN-LOAN-007,M-007,Equipment term loan,Tunisia Equipment Finance,348289.2,812674.8,0.0,0.0,0.0,0.081,60,16517.04,15,0.0,,0,2026-08-31,Funding method,14_lease_loan_and_refinancing_offers.xlsx
+FIN-LEASE-007,M-007,Finance lease,Carthage Leasing,116096.4,1044867.6,0.0,0.0,0.0,0.088,60,21588.45,10,0.0,,0,2026-08-31,Funding method,14_lease_loan_and_refinancing_offers.xlsx
+FIN-LOAN-008,M-008,Equipment term loan,Tunisia Equipment Finance,334366.2,780187.8,0.0,0.0,0.0,0.086,60,16044.38,15,0.0,,0,2026-08-31,Funding method,14_lease_loan_and_refinancing_offers.xlsx
+FIN-LEASE-008,M-008,Finance lease,Carthage Leasing,111455.4,1003098.6,0.0,0.0,0.0,0.088,60,20725.45,10,0.0,,0,2026-08-31,Funding method,14_lease_loan_and_refinancing_offers.xlsx
+FIN-LOAN-009,M-009,Equipment term loan,Tunisia Equipment Finance,739204.2,1724809.8,0.0,0.0,0.0,0.081,60,35055.53,15,0.0,,0,2026-08-31,Funding method,14_lease_loan_and_refinancing_offers.xlsx
+FIN-LEASE-009,M-009,Finance lease,Carthage Leasing,246401.4,2217612.6,0.0,0.0,0.0,0.088,60,45819.03,10,0.0,,0,2026-08-31,Funding method,14_lease_loan_and_refinancing_offers.xlsx
+FIN-LOAN-010,M-010,Equipment term loan,Tunisia Equipment Finance,75576.9,176346.1,0.0,0.0,0.0,0.086,60,3626.52,15,0.0,,0,2026-08-31,Funding method,14_lease_loan_and_refinancing_offers.xlsx
+FIN-LEASE-010,M-010,Finance lease,Carthage Leasing,25192.3,226730.7,0.0,0.0,0.0,0.088,60,4684.58,10,0.0,,0,2026-08-31,Funding method,14_lease_loan_and_refinancing_offers.xlsx
+POL-101,M-001,Existing insurance coverage,Maghreb Industrial Assurance,0.0,0.0,55500.0,90000.0,1350000.0,0.0,12,4625.0,0,0.0,,0,2027-03-31,Risk transfer,11_insurance_policies_and_coverage_schedule.xlsx
+POL-102,M-002,Existing insurance coverage,Maghreb Industrial Assurance,0.0,0.0,66300.0,150000.0,2100000.0,0.0,12,5525.0,0,0.0,,0,2027-03-31,Risk transfer,11_insurance_policies_and_coverage_schedule.xlsx
+POL-103,M-003,Existing insurance coverage,Carthage Equipment Insurance,0.0,0.0,29400.0,45000.0,660000.0,0.0,12,2450.0,0,0.0,,0,2026-12-31,Risk transfer,11_insurance_policies_and_coverage_schedule.xlsx
+POL-104,M-004,Existing insurance coverage,Carthage Equipment Insurance,0.0,0.0,21600.0,30000.0,420000.0,0.0,12,1800.0,0,0.0,,0,2026-12-31,Risk transfer,11_insurance_policies_and_coverage_schedule.xlsx
+POL-105,M-005,Existing insurance coverage,Maghreb Industrial Assurance,0.0,0.0,61200.0,105000.0,1650000.0,0.0,12,5100.0,0,0.0,,0,2027-03-31,Risk transfer,11_insurance_policies_and_coverage_schedule.xlsx
+POL-106,M-006,Existing insurance coverage,Robotics Service Assurance,0.0,0.0,25800.0,36000.0,750000.0,0.0,12,2150.0,0,0.0,,0,2027-02-28,Risk transfer,11_insurance_policies_and_coverage_schedule.xlsx
+POL-107,M-007,Existing insurance coverage,Carthage Equipment Insurance,0.0,0.0,33600.0,60000.0,840000.0,0.0,12,2800.0,0,0.0,,0,2026-12-31,Risk transfer,11_insurance_policies_and_coverage_schedule.xlsx
+POL-108,M-008,Existing insurance coverage,Manufacturer Warranty Program,0.0,0.0,0.0,15000.0,900000.0,0.0,12,0.0,0,0.0,,0,2027-04-10,Risk transfer,11_insurance_policies_and_coverage_schedule.xlsx
+POL-109,M-009,Existing insurance coverage,Maghreb Industrial Assurance,0.0,0.0,72000.0,120000.0,1500000.0,0.0,12,6000.0,0,0.0,,0,2027-03-31,Risk transfer,11_insurance_policies_and_coverage_schedule.xlsx

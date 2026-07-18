@@ -1,0 +1,338 @@
+{
+  "meta": {
+    "generated_at": "2026-07-18T16:47:27",
+    "machinery_source": "sensor",
+    "currency": "TND",
+    "fx_note": "machinery USD figures converted at 1 USD = 3.1 TND",
+    "human_approval_required": true
+  },
+  "financial_capacity": {
+    "company": "Carthage Components Industries S.A.",
+    "currency": "TND",
+    "cash": 1850000.0,
+    "avg_monthly_operating_outflow": 3900000.0,
+    "cash_runway_months": 0.47,
+    "credit_limit": 8250000.0,
+    "credit_used": 2700000.0,
+    "credit_headroom_raw": 5550000.0,
+    "usable_credit_headroom": 3900000.0,
+    "max_credit_utilization": 0.8,
+    "insurance_total_annual_premium": 365400.0,
+    "insurance_total_coverage_limit": 10170000.0,
+    "median_deductible": 60000.0,
+    "min_runway_months": 0.35,
+    "interest_coverage_ratio": 4.4,
+    "debt_to_equity_ratio": 0.590909,
+    "ebitda_margin": 0.152083
+  },
+  "machines": [
+    {
+      "machine_id": "M008",
+      "machine_name": "centrifugal pump",
+      "source": "sensor_pipeline",
+      "rank": 1,
+      "is_bottleneck": true,
+      "health_index": 1.135,
+      "p_failure_90d": 0.986,
+      "rul_days": 0.0,
+      "expected_cost": 761338.86,
+      "adjusted_expected_cost": 1903347.15,
+      "replacement_cost": 294500.0,
+      "risk_level": "critical",
+      "strategies": {
+        "self_insure": {
+          "feasible": false,
+          "note": "NOT feasible: reserving 1,903,347 TND leaves 0.00 months runway (minimum 0.35)"
+        },
+        "insure": {
+          "feasible": true,
+          "expensive": false,
+          "low_value": false,
+          "indicative_premium": 4417.5,
+          "note": "feasible: indicative premium 4,418 TND/yr vs expected exposure 1,903,347 TND"
+        },
+        "replace": {
+          "feasible": true,
+          "note": "feasible: replacement 294,500 TND vs usable credit headroom 3,900,000 TND"
+        },
+        "refinance": {
+          "feasible": true,
+          "note": "feasible: needs 88,350 TND (30% of asset) of 3,900,000 TND headroom"
+        }
+      },
+      "baseline_recommendation": "replace",
+      "baseline_reason": "imminent failure of a bottleneck machine and replacement is cheaper than the expected loss"
+    },
+    {
+      "machine_id": "M002",
+      "machine_name": "hydraulic stamping press",
+      "source": "sensor_pipeline",
+      "rank": 2,
+      "is_bottleneck": true,
+      "health_index": 0.837,
+      "p_failure_90d": 0.869,
+      "rul_days": 14.4,
+      "expected_cost": 742188.64,
+      "adjusted_expected_cost": 1855471.58,
+      "replacement_cost": 3875000.0,
+      "risk_level": "critical",
+      "strategies": {
+        "self_insure": {
+          "feasible": false,
+          "note": "NOT feasible: reserving 1,855,472 TND leaves 0.00 months runway (minimum 0.35)"
+        },
+        "insure": {
+          "feasible": true,
+          "expensive": false,
+          "low_value": false,
+          "indicative_premium": 58125.0,
+          "note": "feasible: indicative premium 58,125 TND/yr vs expected exposure 1,855,472 TND"
+        },
+        "replace": {
+          "feasible": true,
+          "note": "feasible: replacement 3,875,000 TND vs usable credit headroom 3,900,000 TND"
+        },
+        "refinance": {
+          "feasible": true,
+          "note": "feasible: needs 1,162,500 TND (30% of asset) of 3,900,000 TND headroom"
+        }
+      },
+      "baseline_recommendation": "insure",
+      "baseline_reason": "transfers a large exposure for a small certain premium"
+    },
+    {
+      "machine_id": "M004",
+      "machine_name": "injection molder",
+      "source": "sensor_pipeline",
+      "rank": 3,
+      "is_bottleneck": true,
+      "health_index": 0.48,
+      "p_failure_90d": 0.277,
+      "rul_days": 91.0,
+      "expected_cost": 265782.13,
+      "adjusted_expected_cost": 664455.3,
+      "replacement_cost": 6510000.0,
+      "risk_level": "elevated",
+      "strategies": {
+        "self_insure": {
+          "feasible": false,
+          "note": "NOT feasible: reserving 664,455 TND leaves 0.30 months runway (minimum 0.35)"
+        },
+        "insure": {
+          "feasible": true,
+          "expensive": false,
+          "low_value": false,
+          "indicative_premium": 97650.0,
+          "note": "feasible: indicative premium 97,650 TND/yr vs expected exposure 664,455 TND"
+        },
+        "replace": {
+          "feasible": false,
+          "note": "NOT feasible: replacement 6,510,000 TND vs usable credit headroom 3,900,000 TND"
+        },
+        "refinance": {
+          "feasible": true,
+          "note": "feasible: needs 1,953,000 TND (30% of asset) of 3,900,000 TND headroom"
+        }
+      },
+      "baseline_recommendation": "insure",
+      "baseline_reason": "transfers a large exposure for a small certain premium"
+    },
+    {
+      "machine_id": "M007",
+      "machine_name": "boiler",
+      "source": "sensor_pipeline",
+      "rank": 4,
+      "is_bottleneck": false,
+      "health_index": 0.408,
+      "p_failure_90d": 0.177,
+      "rul_days": 223.8,
+      "expected_cost": 168189.85,
+      "adjusted_expected_cost": 168189.85,
+      "replacement_cost": 2635000.0,
+      "risk_level": "moderate",
+      "strategies": {
+        "self_insure": {
+          "feasible": true,
+          "note": "feasible: reserving 168,190 TND leaves 0.43 months runway (minimum 0.35)"
+        },
+        "insure": {
+          "feasible": true,
+          "expensive": false,
+          "low_value": false,
+          "indicative_premium": 39525.0,
+          "note": "feasible: indicative premium 39,525 TND/yr vs expected exposure 168,190 TND"
+        },
+        "replace": {
+          "feasible": true,
+          "note": "feasible: replacement 2,635,000 TND vs usable credit headroom 3,900,000 TND"
+        },
+        "refinance": {
+          "feasible": true,
+          "note": "feasible: needs 790,500 TND (30% of asset) of 3,900,000 TND headroom"
+        }
+      },
+      "baseline_recommendation": "insure",
+      "baseline_reason": "transfers a large exposure for a small certain premium"
+    },
+    {
+      "machine_id": "M005",
+      "machine_name": "industrial air compressor",
+      "source": "sensor_pipeline",
+      "rank": 5,
+      "is_bottleneck": false,
+      "health_index": 0.755,
+      "p_failure_90d": 0.775,
+      "rul_days": 17.1,
+      "expected_cost": 55732.73,
+      "adjusted_expected_cost": 55732.73,
+      "replacement_cost": 449500.0,
+      "risk_level": "critical",
+      "strategies": {
+        "self_insure": {
+          "feasible": true,
+          "note": "feasible: reserving 55,733 TND leaves 0.46 months runway (minimum 0.35)"
+        },
+        "insure": {
+          "feasible": true,
+          "expensive": false,
+          "low_value": true,
+          "indicative_premium": 6742.5,
+          "note": "available but LOW VALUE: exposure 55,733 TND is below the typical deductible 60,000 TND"
+        },
+        "replace": {
+          "feasible": true,
+          "note": "feasible: replacement 449,500 TND vs usable credit headroom 3,900,000 TND"
+        },
+        "refinance": {
+          "feasible": true,
+          "note": "feasible: needs 134,850 TND (30% of asset) of 3,900,000 TND headroom"
+        }
+      },
+      "baseline_recommendation": "self_insure",
+      "baseline_reason": "exposure below deductible; cheapest to retain the risk"
+    },
+    {
+      "machine_id": "M006",
+      "machine_name": "robotic welding cell",
+      "source": "sensor_pipeline",
+      "rank": 6,
+      "is_bottleneck": false,
+      "health_index": 0.33,
+      "p_failure_90d": 0.103,
+      "rul_days": 3650.0,
+      "expected_cost": 27785.52,
+      "adjusted_expected_cost": 27785.52,
+      "replacement_cost": 1488000.0,
+      "risk_level": "moderate",
+      "strategies": {
+        "self_insure": {
+          "feasible": true,
+          "note": "feasible: reserving 27,786 TND leaves 0.47 months runway (minimum 0.35)"
+        },
+        "insure": {
+          "feasible": true,
+          "expensive": true,
+          "low_value": true,
+          "indicative_premium": 22320.0,
+          "note": "available but LOW VALUE: exposure 27,786 TND is below the typical deductible 60,000 TND"
+        },
+        "replace": {
+          "feasible": true,
+          "note": "feasible: replacement 1,488,000 TND vs usable credit headroom 3,900,000 TND"
+        },
+        "refinance": {
+          "feasible": true,
+          "note": "feasible: needs 446,400 TND (30% of asset) of 3,900,000 TND headroom"
+        }
+      },
+      "baseline_recommendation": "self_insure",
+      "baseline_reason": "exposure below deductible; cheapest to retain the risk"
+    },
+    {
+      "machine_id": "M001",
+      "machine_name": "cnc lathe",
+      "source": "sensor_pipeline",
+      "rank": 7,
+      "is_bottleneck": false,
+      "health_index": 0.096,
+      "p_failure_90d": 0.017,
+      "rul_days": 261.4,
+      "expected_cost": 2134.57,
+      "adjusted_expected_cost": 2134.57,
+      "replacement_cost": 992000.0,
+      "risk_level": "low",
+      "strategies": {
+        "self_insure": {
+          "feasible": true,
+          "note": "feasible: reserving 2,135 TND leaves 0.47 months runway (minimum 0.35)"
+        },
+        "insure": {
+          "feasible": true,
+          "expensive": true,
+          "low_value": true,
+          "indicative_premium": 14880.0,
+          "note": "available but LOW VALUE: exposure 2,135 TND is below the typical deductible 60,000 TND"
+        },
+        "replace": {
+          "feasible": true,
+          "note": "feasible: replacement 992,000 TND vs usable credit headroom 3,900,000 TND"
+        },
+        "refinance": {
+          "feasible": true,
+          "note": "feasible: needs 297,600 TND (30% of asset) of 3,900,000 TND headroom"
+        }
+      },
+      "baseline_recommendation": "self_insure",
+      "baseline_reason": "exposure below deductible; cheapest to retain the risk"
+    },
+    {
+      "machine_id": "M003",
+      "machine_name": "conveyor system",
+      "source": "sensor_pipeline",
+      "rank": 8,
+      "is_bottleneck": false,
+      "health_index": 0.02,
+      "p_failure_90d": 0.01,
+      "rul_days": 3650.0,
+      "expected_cost": 534.91,
+      "adjusted_expected_cost": 534.91,
+      "replacement_cost": 558000.0,
+      "risk_level": "low",
+      "strategies": {
+        "self_insure": {
+          "feasible": true,
+          "note": "feasible: reserving 535 TND leaves 0.47 months runway (minimum 0.35)"
+        },
+        "insure": {
+          "feasible": true,
+          "expensive": true,
+          "low_value": true,
+          "indicative_premium": 8370.0,
+          "note": "available but LOW VALUE: exposure 535 TND is below the typical deductible 60,000 TND"
+        },
+        "replace": {
+          "feasible": true,
+          "note": "feasible: replacement 558,000 TND vs usable credit headroom 3,900,000 TND"
+        },
+        "refinance": {
+          "feasible": true,
+          "note": "feasible: needs 167,400 TND (30% of asset) of 3,900,000 TND headroom"
+        }
+      },
+      "baseline_recommendation": "self_insure",
+      "baseline_reason": "exposure below deductible; cheapest to retain the risk"
+    }
+  ],
+  "portfolio": {
+    "machine_count": 8,
+    "total_adjusted_expected_cost": 4677651.61,
+    "insurance_coverage_limit": 10170000.0,
+    "coverage_gap": 0.0,
+    "top_risk_machine": "M008",
+    "critical_machines": [
+      "M008",
+      "M002",
+      "M005"
+    ]
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "kpis": {
+    "cash_runway_months": 2.44,
+    "credit_headroom_usd": 1600000.0,
+    "coverage_gap_usd": 508919.87,
+    "total_adjusted_expected_cost_usd": 1508919.87,
+    "current_cash_usd": 2000000.0,
+    "avg_monthly_opex_usd": 820359.67,
+    "coverage_limit_usd": 1000000.0,
+    "deductible_usd": 50000.0
+  },
+  "rule_parameters": {
+    "self_insure_min_runway_months": 2.0,
+    "replace_max_headroom_fraction": 1.0,
+    "refinance_equity_fraction": 0.3,
+    "indicative_premium_rate": 0.015,
+    "insure_expensive_premium_to_exposure": 0.5
+  },
+  "machines": [
+    {
+      "machine_id": "M008",
+      "rank": 1,
+      "expected_cost_usd": 245593.18,
+      "adjusted_expected_cost_usd": 613982.95,
+      "replacement_cost_usd": 95000.0,
+      "p_failure_90d": 0.986,
+      "rul_days": 0.0,
+      "feasible_strategies": [
+        "insure",
+        "replace",
+        "refinance"
+      ],
+      "strategy_notes": {
+        "self_insure": "NOT feasible: reserving $613,983 leaves only 1.69 months runway (< 2.0)",
+        "insure": "feasible: indicative premium $1,425/yr vs expected exposure $613,983",
+        "replace": "feasible: replacement $95,000 fits in $1,600,000 credit headroom",
+        "refinance": "feasible: needs $28,500 (30% of asset) of $1,600,000 headroom"
+      }
+    },
+    {
+      "machine_id": "M002",
+      "rank": 2,
+      "expected_cost_usd": 239415.69,
+      "adjusted_expected_cost_usd": 598539.22,
+      "replacement_cost_usd": 1250000.0,
+      "p_failure_90d": 0.869,
+      "rul_days": 14.4,
+      "feasible_strategies": [
+        "insure",
+        "replace",
+        "refinance"
+      ],
+      "strategy_notes": {
+        "self_insure": "NOT feasible: reserving $598,539 leaves only 1.71 months runway (< 2.0)",
+        "insure": "feasible: indicative premium $18,750/yr vs expected exposure $598,539",
+        "replace": "feasible: replacement $1,250,000 fits in $1,600,000 credit headroom",
+        "refinance": "feasible: needs $375,000 (30% of asset) of $1,600,000 headroom"
+      }
+    },
+    {
+      "machine_id": "M004",
+      "rank": 3,
+      "expected_cost_usd": 85736.17,
+      "adjusted_expected_cost_usd": 214340.42,
+      "replacement_cost_usd": 2100000.0,
+      "p_failure_90d": 0.277,
+      "rul_days": 91.0,
+      "feasible_strategies": [
+        "self_insure",
+        "insure",
+        "refinance"
+      ],
+      "strategy_notes": {
+        "self_insure": "feasible: 2.18 months runway after reserving $214,340",
+        "insure": "feasible: indicative premium $31,500/yr vs expected exposure $214,340",
+        "replace": "NOT feasible: replacement $2,100,000 exceeds $1,600,000 credit headroom",
+        "refinance": "feasible: needs $630,000 (30% of asset) of $1,600,000 headroom"
+      }
+    },
+    {
+      "machine_id": "M007",
+      "rank": 4,
+      "expected_cost_usd": 54254.79,
+      "adjusted_expected_cost_usd": 54254.79,
+      "replacement_cost_usd": 850000.0,
+      "p_failure_90d": 0.177,
+      "rul_days": 223.8,
+      "feasible_strategies": [
+        "self_insure",
+        "insure",
+        "replace",
+        "refinance"
+      ],
+      "strategy_notes": {
+        "self_insure": "feasible: 2.37 months runway after reserving $54,255",
+        "insure": "feasible: indicative premium $12,750/yr vs expected exposure $54,255",
+        "replace": "feasible: replacement $850,000 fits in $1,600,000 credit headroom",
+        "refinance": "feasible: needs $255,000 (30% of asset) of $1,600,000 headroom"
+      }
+    },
+    {
+      "machine_id": "M005",
+      "rank": 5,
+      "expected_cost_usd": 17978.3,
+      "adjusted_expected_cost_usd": 17978.3,
+      "replacement_cost_usd": 145000.0,
+      "p_failure_90d": 0.775,
+      "rul_days": 17.1,
+      "feasible_strategies": [
+        "self_insure",
+        "insure",
+        "replace",
+        "refinance"
+      ],
+      "strategy_notes": {
+        "self_insure": "feasible: 2.42 months runway after reserving $17,978",
+        "insure": "available but LOW VALUE: expected exposure $17,978 is below the $50,000 deductible",
+        "replace": "feasible: replacement $145,000 fits in $1,600,000 credit headroom",
+        "refinance": "feasible: needs $43,500 (30% of asset) of $1,600,000 headroom"
+      }
+    },
+    {
+      "machine_id": "M006",
+      "rank": 6,
+      "expected_cost_usd": 8963.07,
+      "adjusted_expected_cost_usd": 8963.07,
+      "replacement_cost_usd": 480000.0,
+      "p_failure_90d": 0.103,
+      "rul_days": 3650.0,
+      "feasible_strategies": [
+        "self_insure",
+        "insure",
+        "replace",
+        "refinance"
+      ],
+      "strategy_notes": {
+        "self_insure": "feasible: 2.43 months runway after reserving $8,963",
+        "insure": "available but LOW VALUE: expected exposure $8,963 is below the $50,000 deductible",
+        "replace": "feasible: replacement $480,000 fits in $1,600,000 credit headroom",
+        "refinance": "feasible: needs $144,000 (30% of asset) of $1,600,000 headroom"
+      }
+    },
+    {
+      "machine_id": "M001",
+      "rank": 7,
+      "expected_cost_usd": 688.57,
+      "adjusted_expected_cost_usd": 688.57,
+      "replacement_cost_usd": 320000.0,
+      "p_failure_90d": 0.017,
+      "rul_days": 261.4,
+      "feasible_strategies": [
+        "self_insure",
+        "insure",
+        "replace",
+        "refinance"
+      ],
+      "strategy_notes": {
+        "self_insure": "feasible: 2.44 months runway after reserving $689",
+        "insure": "available but LOW VALUE: expected exposure $689 is below the $50,000 deductible",
+        "replace": "feasible: replacement $320,000 fits in $1,600,000 credit headroom",
+        "refinance": "feasible: needs $96,000 (30% of asset) of $1,600,000 headroom"
+      }
+    },
+    {
+      "machine_id": "M003",
+      "rank": 8,
+      "expected_cost_usd": 172.55,
+      "adjusted_expected_cost_usd": 172.55,
+      "replacement_cost_usd": 180000.0,
+      "p_failure_90d": 0.01,
+      "rul_days": 3650.0,
+      "feasible_strategies": [
+        "self_insure",
+        "insure",
+        "replace",
+        "refinance"
+      ],
+      "strategy_notes": {
+        "self_insure": "feasible: 2.44 months runway after reserving $173",
+        "insure": "available but LOW VALUE: expected exposure $173 is below the $50,000 deductible",
+        "replace": "feasible: replacement $180,000 fits in $1,600,000 credit headroom",
+        "refinance": "feasible: needs $54,000 (30% of asset) of $1,600,000 headroom"
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+rank,machine_id,machine_type,is_bottleneck,expected_cost_usd,adjusted_expected_cost_usd,p_failure_90d,rul_days
+1,M008,centrifugal_pump,True,245593.18,613982.95,0.986,0.0
+2,M002,hydraulic_stamping_press,True,239415.69,598539.22,0.869,14.4
+3,M004,injection_molder,True,85736.17,214340.42,0.277,91.0
+4,M007,boiler,False,54254.79,54254.79,0.177,223.8
+5,M005,industrial_air_compressor,False,17978.3,17978.3,0.775,17.1
+6,M006,robotic_welding_cell,False,8963.07,8963.07,0.103,3650.0
+7,M001,cnc_lathe,False,688.57,688.57,0.017,261.4
+8,M003,conveyor_system,False,172.55,172.55,0.01,3650.0

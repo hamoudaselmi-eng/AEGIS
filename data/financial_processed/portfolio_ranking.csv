@@ -1,0 +1,11 @@
+﻿portfolio_rank,machine_id,machine_name,criticality_1_5,failure_probability_90d,gross_failure_loss_tnd,expected_gross_loss_90d_tnd,insurance_coverage_ratio,expected_uninsured_loss_90d_tnd,criticality_multiplier,risk_priority_score_tnd,self_insurance_feasible,recommended_strategy,recommended_expected_cost_90d_tnd,recommended_funding_method,recommended_funding_offer_id,recommendation_reason,requires_human_approval
+1,M-004,Main Conveyor Drive,4.0,0.34,385692.0,131135.28,0.064762,122642.76,1.422,174398.0,Yes,Self-insure / retain risk,131135.28,,,Alternative savings are below the minimum recommendation threshold,Yes
+2,M-003,Central Air Compressor,4.0,0.28,889294.0,249002.32,0.742162,64202.32,1.44,92451.34,Yes,Existing insurance coverage,71446.67,,,Existing active policy,Yes
+3,M-006,Welding Robot Cell,4.0,0.12,377650.0,45318.0,0.147306,38642.4,1.438,55567.77,Yes,Self-insure / retain risk,45318.0,,,Alternative savings are below the minimum recommendation threshold,Yes
+4,M-007,Process Chiller,4.0,0.22,1000712.0,220156.64,0.839402,35356.64,1.442,50984.27,Yes,Existing insurance coverage,43635.9,,,Existing active policy,Yes
+5,M-005,Injection Molding Machine,5.0,0.16,556514.4,89042.3,0.811326,16800.0,1.566,26308.8,Yes,Existing insurance coverage,31880.08,,,Existing active policy,Yes
+6,M-001,CNC Machining Center,5.0,0.18,681870.0,122736.6,0.86801,16200.0,1.565,25353.0,Yes,Existing insurance coverage,29875.56,,,Existing active policy,Yes
+7,M-002,Hydraulic Forming Press,5.0,0.09,711488.2,64033.94,0.789174,13500.0,1.568,21168.0,Yes,Existing insurance coverage,29836.76,,,Existing active policy,Yes
+8,M-009,Steam Boiler,5.0,0.11,1334167.0,146758.37,0.910056,13200.0,1.57,20724.0,Yes,Existing insurance coverage,30941.27,,,Existing active policy,Yes
+9,M-010,Electric Forklift,2.0,0.25,30735.0,7683.75,0.0,7683.75,1.16,8913.15,Yes,Self-insure / retain risk,7683.75,,,Post-failure liquidity remains above policy minimum,Yes
+10,M-008,Automated Packaging Line,3.0,0.07,109140.0,7639.8,0.794805,1567.65,1.28,2006.59,Yes,Existing insurance coverage,1567.65,,,Existing active policy,Yes

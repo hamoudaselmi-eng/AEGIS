@@ -1,0 +1,248 @@
+{
+  "entity": "Meridian Precision Components LLC (single plant)",
+  "currency": "USD",
+  "basis": "management accounts, monthly, trailing 12 months",
+  "period": "2025-07..2026-06",
+  "months": [
+    {
+      "month": "2025-07",
+      "revenue": 3094346,
+      "cogs": 2081570,
+      "gross_profit": 1012776,
+      "gross_margin_pct": 32.7,
+      "opex": {
+        "labor": 429222,
+        "utilities": 92871,
+        "maintenance": 89302,
+        "insurance": 6500,
+        "admin_other": 200545
+      },
+      "opex_total": 818440,
+      "ebitda": 194336,
+      "accounts_receivable": 4641519,
+      "inventory": 4163140,
+      "current_liabilities": 3314198,
+      "cash_and_equivalents": 884912
+    },
+    {
+      "month": "2025-08",
+      "revenue": 3130773,
+      "cogs": 2099955,
+      "gross_profit": 1030818,
+      "gross_margin_pct": 32.9,
+      "opex": {
+        "labor": 432887,
+        "utilities": 94995,
+        "maintenance": 87343,
+        "insurance": 6500,
+        "admin_other": 197539
+      },
+      "opex_total": 819264,
+      "ebitda": 211554,
+      "accounts_receivable": 4696160,
+      "inventory": 4199910,
+      "current_liabilities": 3339937,
+      "cash_and_equivalents": 1037150
+    },
+    {
+      "month": "2025-09",
+      "revenue": 3464940,
+      "cogs": 2352445,
+      "gross_profit": 1112495,
+      "gross_margin_pct": 32.1,
+      "opex": {
+        "labor": 433456,
+        "utilities": 97432,
+        "maintenance": 94346,
+        "insurance": 6500,
+        "admin_other": 199409
+      },
+      "opex_total": 831143,
+      "ebitda": 281352,
+      "accounts_receivable": 5197410,
+      "inventory": 4704890,
+      "current_liabilities": 3693423,
+      "cash_and_equivalents": 1185915
+    },
+    {
+      "month": "2025-10",
+      "revenue": 3653132,
+      "cogs": 2475793,
+      "gross_profit": 1177339,
+      "gross_margin_pct": 32.2,
+      "opex": {
+        "labor": 422838,
+        "utilities": 98035,
+        "maintenance": 88932,
+        "insurance": 6500,
+        "admin_other": 203446
+      },
+      "opex_total": 819751,
+      "ebitda": 357588,
+      "accounts_receivable": 5479698,
+      "inventory": 4951586,
+      "current_liabilities": 3866110,
+      "cash_and_equivalents": 1301296
+    },
+    {
+      "month": "2025-11",
+      "revenue": 3678631,
+      "cogs": 2449849,
+      "gross_profit": 1228782,
+      "gross_margin_pct": 33.4,
+      "opex": {
+        "labor": 442450,
+        "utilities": 92377,
+        "maintenance": 78347,
+        "insurance": 6500,
+        "admin_other": 205743
+      },
+      "opex_total": 825417,
+      "ebitda": 403365,
+      "accounts_receivable": 5517946,
+      "inventory": 4899698,
+      "current_liabilities": 3829789,
+      "cash_and_equivalents": 1516344
+    },
+    {
+      "month": "2025-12",
+      "revenue": 3674785,
+      "cogs": 2476845,
+      "gross_profit": 1197940,
+      "gross_margin_pct": 32.6,
+      "opex": {
+        "labor": 426218,
+        "utilities": 107874,
+        "maintenance": 90801,
+        "insurance": 6500,
+        "admin_other": 194801
+      },
+      "opex_total": 826194,
+      "ebitda": 371746,
+      "accounts_receivable": 5512178,
+      "inventory": 4953690,
+      "current_liabilities": 3867583,
+      "cash_and_equivalents": 1665845
+    },
+    {
+      "month": "2026-01",
+      "revenue": 3225695,
+      "cogs": 2185002,
+      "gross_profit": 1040693,
+      "gross_margin_pct": 32.3,
+      "opex": {
+        "labor": 436110,
+        "utilities": 107037,
+        "maintenance": 97252,
+        "insurance": 6500,
+        "admin_other": 193207
+      },
+      "opex_total": 840106,
+      "ebitda": 200587,
+      "accounts_receivable": 4838542,
+      "inventory": 4370004,
+      "current_liabilities": 3459003,
+      "cash_and_equivalents": 1681584
+    },
+    {
+      "month": "2026-02",
+      "revenue": 3276824,
+      "cogs": 2225788,
+      "gross_profit": 1051036,
+      "gross_margin_pct": 32.1,
+      "opex": {
+        "labor": 431071,
+        "utilities": 110876,
+        "maintenance": 75630,
+        "insurance": 6500,
+        "admin_other": 192556
+      },
+      "opex_total": 816633,
+      "ebitda": 234403,
+      "accounts_receivable": 4915236,
+      "inventory": 4451576,
+      "current_liabilities": 3516103,
+      "cash_and_equivalents": 1854640
+    },
+    {
+      "month": "2026-03",
+      "revenue": 3347444,
+      "cogs": 2249577,
+      "gross_profit": 1097867,
+      "gross_margin_pct": 32.8,
+      "opex": {
+        "labor": 419561,
+        "utilities": 94428,
+        "maintenance": 85551,
+        "insurance": 6500,
+        "admin_other": 196036
+      },
+      "opex_total": 802076,
+      "ebitda": 295791,
+      "accounts_receivable": 5021166,
+      "inventory": 4499154,
+      "current_liabilities": 3549408,
+      "cash_and_equivalents": 1848286
+    },
+    {
+      "month": "2026-04",
+      "revenue": 3365596,
+      "cogs": 2289211,
+      "gross_profit": 1076385,
+      "gross_margin_pct": 32.0,
+      "opex": {
+        "labor": 428481,
+        "utilities": 91707,
+        "maintenance": 89180,
+        "insurance": 6500,
+        "admin_other": 199583
+      },
+      "opex_total": 815451,
+      "ebitda": 260934,
+      "accounts_receivable": 5048394,
+      "inventory": 4578422,
+      "current_liabilities": 3604895,
+      "cash_and_equivalents": 1859296
+    },
+    {
+      "month": "2026-05",
+      "revenue": 3345327,
+      "cogs": 2227991,
+      "gross_profit": 1117336,
+      "gross_margin_pct": 33.4,
+      "opex": {
+        "labor": 431569,
+        "utilities": 95461,
+        "maintenance": 87145,
+        "insurance": 6500,
+        "admin_other": 199656
+      },
+      "opex_total": 820331,
+      "ebitda": 297005,
+      "accounts_receivable": 5017990,
+      "inventory": 4455982,
+      "current_liabilities": 3519187,
+      "cash_and_equivalents": 1875202
+    },
+    {
+      "month": "2026-06",
+      "revenue": 3321772,
+      "cogs": 2261496,
+      "gross_profit": 1060276,
+      "gross_margin_pct": 31.9,
+      "opex": {
+        "labor": 434991,
+        "utilities": 91583,
+        "maintenance": 85723,
+        "insurance": 6500,
+        "admin_other": 206500
+      },
+      "opex_total": 825297,
+      "ebitda": 234979,
+      "accounts_receivable": 4982658,
+      "inventory": 4522992,
+      "current_liabilities": 3566094,
+      "cash_and_equivalents": 2000000
+    }
+  ]
+}

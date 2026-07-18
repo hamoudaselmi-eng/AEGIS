@@ -1,0 +1,9 @@
+{
+  "facility_type": "revolving_credit_line",
+  "lender": "First Meridian Commercial Bank",
+  "limit_usd": 5000000,
+  "drawn_usd": 3400000,
+  "interest_rate_pct": 7.15,
+  "benchmark": "SOFR + 2.85%",
+  "maturity_date": "2028-09-30"
+}

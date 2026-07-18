@@ -1,0 +1,11 @@
+﻿machine_id,machine_name,assessment_date,condition_score_0_100,failure_probability_30d,failure_probability_90d,failure_probability_365d,likely_failure_mode,remaining_useful_life_months,risk_confidence_0_1,vibration_rms_mm_s,bearing_temperature_c,oil_quality_index_0_100,anomaly_score_0_1,sensor_health_index_0_1,inspection_engineer,requires_engineer_review,source_document
+M-001,CNC Machining Center,2026-07-15,61.0,0.07,0.18,0.46,Spindle bearing degradation,22,0.91,7.2,78.0,58,0.76,0.598,"A. Ben Salem, Reliability Engineer",No,01_machine_condition_risk_report.xlsx
+M-002,Hydraulic Forming Press,2026-07-15,72.0,0.03,0.09,0.28,Hydraulic seal and pump wear,48,0.84,4.9,65.0,64,0.48,0.395,"A. Ben Salem, Reliability Engineer",No,01_machine_condition_risk_report.xlsx
+M-003,Central Air Compressor,2026-07-15,49.0,0.12,0.28,0.61,Air-end overheating,12,0.94,8.5,93.0,41,0.89,0.746,"A. Ben Salem, Reliability Engineer",Yes,01_machine_condition_risk_report.xlsx
+M-004,Main Conveyor Drive,2026-07-15,43.0,0.15,0.34,0.69,Gearbox misalignment,9,0.88,9.1,82.0,46,0.91,0.755,"A. Ben Salem, Reliability Engineer",Yes,01_machine_condition_risk_report.xlsx
+M-005,Injection Molding Machine,2026-07-15,66.0,0.06,0.16,0.39,Screw and barrel wear,28,0.86,6.3,74.0,59,0.68,0.528,"A. Ben Salem, Reliability Engineer",No,01_machine_condition_risk_report.xlsx
+M-006,Welding Robot Cell,2026-07-15,74.0,0.04,0.12,0.31,Servo motor backlash,54,0.79,4.5,61.0,76,0.44,0.357,"A. Ben Salem, Reliability Engineer",Yes,01_machine_condition_risk_report.xlsx
+M-007,Process Chiller,2026-07-15,55.0,0.09,0.22,0.52,Compressor refrigerant leak,17,0.89,7.6,87.0,53,0.81,0.667,"A. Ben Salem, Reliability Engineer",No,01_machine_condition_risk_report.xlsx
+M-008,Automated Packaging Line,2026-07-15,84.0,0.02,0.07,0.18,Photoelectric sensor drift,82,0.77,3.1,49.0,88,0.29,0.216,"A. Ben Salem, Reliability Engineer",Yes,01_machine_condition_risk_report.xlsx
+M-009,Steam Boiler,2026-07-15,69.0,0.04,0.11,0.34,Burner control instability,36,0.93,4.1,71.0,72,0.51,0.414,"A. Ben Salem, Reliability Engineer",No,01_machine_condition_risk_report.xlsx
+M-010,Electric Forklift,2026-07-15,52.0,0.1,0.25,0.58,Traction battery degradation,11,0.9,3.8,55.0,70,0.73,0.49,"A. Ben Salem, Reliability Engineer",Yes,01_machine_condition_risk_report.xlsx
